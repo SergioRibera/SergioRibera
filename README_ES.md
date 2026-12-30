@@ -4,9 +4,7 @@
 
 Desarrollador Rust de Santa Cruz, Bolivia. Hago aplicaciones de escritorio, herramientas de red y la infraestructura que las sostiene, y dirijo [RustLangES](https://github.com/RustLangES), una comunidad de Rust en español de más de 5000 personas.
 
-[LinkedIn](https://www.linkedin.com/in/sergioribera/) · [YouTube](https://youtube.com/SergioRibera) · [X](https://x.com/sergioribera_rs) · [Twitch](https://www.twitch.tv/sergioribera_rs) · [Instagram](https://www.instagram.com/sergio_riberacosta/)
-
-[![GitHub stars](https://img.shields.io/github/stars/SergioRibera?style=flat-square&label=estrellas&labelColor=2d2d2d&color=b7410e)](https://github.com/SergioRibera?tab=repositories&sort=stargazers) [![GitHub followers](https://img.shields.io/github/followers/SergioRibera?style=flat-square&label=seguidores&labelColor=2d2d2d&color=b7410e)](https://github.com/SergioRibera?tab=followers) [![Twitch](https://img.shields.io/twitch/status/sergioribera_rs?style=flat-square&label=twitch&labelColor=2d2d2d)](https://www.twitch.tv/sergioribera_rs)
+[LinkedIn](https://www.linkedin.com/in/sergioribera/) | [YouTube](https://youtube.com/SergioRibera) | [X](https://x.com/sergioribera_rs) | [Twitch](https://www.twitch.tv/sergioribera_rs) | [Instagram](https://www.instagram.com/sergio_riberacosta/)
 
 ## En qué estoy trabajando
 
@@ -42,12 +40,7 @@ Con el equipo de RustLangES revisamos contribuciones, acompañamos a quienes emp
 
 Si querés aprender Rust en español, [pasate a saludar](https://github.com/RustLangES).
 
-<details>
-<summary><b>Mi entorno</b></summary>
-<br>
-
-NixOS · Niri · Nushell · Alacritty · Neovim con Neovide
+Mi entorno:
+NixOS, Niri, Nushell, Alacritty, Neovim con Neovide
 
 Está todo en mis [dotfiles](https://github.com/SergioRibera/dotfiles).
-
-</details>
