@@ -4,9 +4,7 @@
 
 Rust developer from Santa Cruz, Bolivia. I build desktop apps, networking tools and the infrastructure that runs them, and I lead [RustLangES](https://github.com/RustLangES), a Spanish-speaking Rust community of more than 5,000 people.
 
-[LinkedIn](https://www.linkedin.com/in/sergioribera/) · [YouTube](https://youtube.com/SergioRibera) · [X](https://x.com/sergioribera_rs) · [Twitch](https://www.twitch.tv/sergioribera_rs) · [Instagram](https://www.instagram.com/sergio_riberacosta/)
-
-[![GitHub stars](https://img.shields.io/github/stars/SergioRibera?style=flat-square&label=stars&labelColor=2d2d2d&color=b7410e)](https://github.com/SergioRibera?tab=repositories&sort=stargazers) [![GitHub followers](https://img.shields.io/github/followers/SergioRibera?style=flat-square&label=followers&labelColor=2d2d2d&color=b7410e)](https://github.com/SergioRibera?tab=followers) [![Twitch](https://img.shields.io/twitch/status/sergioribera_rs?style=flat-square&label=twitch&labelColor=2d2d2d)](https://www.twitch.tv/sergioribera_rs)
+[LinkedIn](https://www.linkedin.com/in/sergioribera/) | [YouTube](https://youtube.com/SergioRibera) | [X](https://x.com/sergioribera_rs) | [Twitch](https://www.twitch.tv/sergioribera_rs) · [Instagram](https://www.instagram.com/sergio_riberacosta/)
 
 ## What I'm building
 
@@ -42,12 +40,7 @@ With the RustLangES team I review contributions, mentor people starting with Rus
 
 If you speak Spanish and want to learn Rust, [come say hi](https://github.com/RustLangES).
 
-<details>
-<summary><b>My setup</b></summary>
-<br>
+My setup:
+NixOS, Niri, Nushell, Alacritty, Neovim with Neovide
 
-NixOS · Niri · Nushell · Alacritty · Neovim with Neovide
-
-All of it lives in my [dotfiles](https://github.com/SergioRibera/dotfiles).
-
-</details>
+All of it lives in my [dotfiles](https://github.com/SergioRibera/dotfiles)
